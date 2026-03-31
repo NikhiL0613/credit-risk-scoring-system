@@ -1,0 +1,90 @@
+{
+  "model": "Logistic Regression",
+  "top_features": [
+    {
+      "feature": "int_rate",
+      "importance": 0.4625
+    },
+    {
+      "feature": "annual_inc",
+      "importance": 0.398
+    },
+    {
+      "feature": "dti",
+      "importance": 0.1965
+    },
+    {
+      "feature": "risk_composite",
+      "importance": 0.1377
+    },
+    {
+      "feature": "pub_rec",
+      "importance": 0.1376
+    },
+    {
+      "feature": "income_loan_interaction",
+      "importance": 0.1199
+    },
+    {
+      "feature": "installment",
+      "importance": 0.1187
+    },
+    {
+      "feature": "emp_length_num",
+      "importance": 0.0932
+    },
+    {
+      "feature": "delinq_2yrs",
+      "importance": 0.0824
+    },
+    {
+      "feature": "home_ownership_RENT",
+      "importance": 0.0814
+    },
+    {
+      "feature": "term_months",
+      "importance": 0.0748
+    },
+    {
+      "feature": "revol_util",
+      "importance": 0.0577
+    },
+    {
+      "feature": "loan_per_emp_year",
+      "importance": 0.053
+    },
+    {
+      "feature": "verification_status_Source Verified",
+      "importance": 0.0445
+    },
+    {
+      "feature": "revol_bal",
+      "importance": 0.0348
+    },
+    {
+      "feature": "verification_status_Verified",
+      "importance": 0.0318
+    },
+    {
+      "feature": "monthly_burden",
+      "importance": 0.0295
+    },
+    {
+      "feature": "purpose_debt_consolidation",
+      "importance": 0.0291
+    },
+    {
+      "feature": "home_ownership_OTHER",
+      "importance": 0.029
+    },
+    {
+      "feature": "purpose_vacation",
+      "importance": 0.024
+    }
+  ],
+  "interpretation": {
+    "most_important": "int_rate",
+    "least_important_of_top20": "purpose_vacation",
+    "note": "Higher importance means the feature has more influence on default predictions"
+  }
+}

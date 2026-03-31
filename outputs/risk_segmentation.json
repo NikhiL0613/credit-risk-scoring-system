@@ -1,0 +1,28 @@
+{
+  "thresholds": {
+    "LOW": 0.3,
+    "MEDIUM": 0.6,
+    "HIGH": 1.0
+  },
+  "distribution": {
+    "LOW": {
+      "count": 1648,
+      "percentage": 16.5,
+      "avg_default_probability": 0.2267,
+      "actual_default_rate": 0.1444
+    },
+    "MEDIUM": {
+      "count": 5828,
+      "percentage": 58.3,
+      "avg_default_probability": 0.4442,
+      "actual_default_rate": 0.2807
+    },
+    "HIGH": {
+      "count": 2524,
+      "percentage": 25.2,
+      "avg_default_probability": 0.7053,
+      "actual_default_rate": 0.5131
+    }
+  },
+  "total_applicants": 10000
+}

@@ -1,0 +1,80 @@
+{
+  "gender": {
+    "Female": {
+      "count": 4634,
+      "approval_rate": 0.5839,
+      "avg_default_probability": 0.4706,
+      "actual_default_rate": 0.3112
+    },
+    "Male": {
+      "count": 5195,
+      "approval_rate": 0.5682,
+      "avg_default_probability": 0.4777,
+      "actual_default_rate": 0.3213
+    },
+    "Other": {
+      "count": 171,
+      "approval_rate": 0.5906,
+      "avg_default_probability": 0.4706,
+      "actual_default_rate": 0.3392
+    }
+  },
+  "age_group": {
+    "21-30": {
+      "count": 2837,
+      "approval_rate": 0.478,
+      "avg_default_probability": 0.5212,
+      "actual_default_rate": 0.3458
+    },
+    "31-40": {
+      "count": 3198,
+      "approval_rate": 0.5572,
+      "avg_default_probability": 0.4863,
+      "actual_default_rate": 0.3221
+    },
+    "41-50": {
+      "count": 2574,
+      "approval_rate": 0.6333,
+      "avg_default_probability": 0.4466,
+      "actual_default_rate": 0.3034
+    },
+    "51-60": {
+      "count": 1116,
+      "approval_rate": 0.6891,
+      "avg_default_probability": 0.4134,
+      "actual_default_rate": 0.2823
+    },
+    "61+": {
+      "count": 275,
+      "approval_rate": 0.8073,
+      "avg_default_probability": 0.3565,
+      "actual_default_rate": 0.2255
+    }
+  },
+  "home_ownership": {
+    "MORTGAGE": {
+      "count": 4199,
+      "approval_rate": 0.5999,
+      "avg_default_probability": 0.4626,
+      "actual_default_rate": 0.2984
+    },
+    "OTHER": {
+      "count": 344,
+      "approval_rate": 0.686,
+      "avg_default_probability": 0.4178,
+      "actual_default_rate": 0.3081
+    },
+    "OWN": {
+      "count": 1547,
+      "approval_rate": 0.5999,
+      "avg_default_probability": 0.4654,
+      "actual_default_rate": 0.3219
+    },
+    "RENT": {
+      "count": 3910,
+      "approval_rate": 0.5309,
+      "avg_default_probability": 0.4953,
+      "actual_default_rate": 0.3355
+    }
+  }
+}

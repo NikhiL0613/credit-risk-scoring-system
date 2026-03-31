@@ -1,0 +1,35 @@
+{
+  "Logistic Regression": {
+    "best_params": {
+      "solver": "liblinear",
+      "penalty": "l1",
+      "class_weight": null,
+      "C": 0.01
+    },
+    "best_auc": 0.6927,
+    "time": 54.0
+  },
+  "Random Forest": {
+    "best_params": {
+      "n_estimators": 100,
+      "min_samples_split": 2,
+      "min_samples_leaf": 20,
+      "max_features": "log2",
+      "max_depth": 8
+    },
+    "best_auc": 0.6847,
+    "time": 38.4
+  },
+  "XGBoost": {
+    "best_params": {
+      "subsample": 1.0,
+      "n_estimators": 300,
+      "min_child_weight": 5,
+      "max_depth": 4,
+      "learning_rate": 0.01,
+      "colsample_bytree": 1.0
+    },
+    "best_auc": 0.6873,
+    "time": 15.7
+  }
+}

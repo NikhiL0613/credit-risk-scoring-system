@@ -1,0 +1,61 @@
+{
+  "pipeline_version": "2.0.0",
+  "total_runtime_seconds": 130.7,
+  "dataset_size": 50000,
+  "features_total": 43,
+  "features_engineered": 12,
+  "best_model": "Logistic Regression",
+  "metrics": {
+    "accuracy": 0.6432,
+    "precision": 0.453,
+    "recall": 0.6062,
+    "f1_score": 0.5185,
+    "roc_auc": 0.6806,
+    "avg_precision": 0.5045,
+    "cv_auc": 0.6923,
+    "train_time_seconds": 0.09
+  },
+  "risk_distribution": {
+    "LOW": {
+      "count": 1648,
+      "percentage": 16.5,
+      "avg_default_probability": 0.2267,
+      "actual_default_rate": 0.1444
+    },
+    "MEDIUM": {
+      "count": 5828,
+      "percentage": 58.3,
+      "avg_default_probability": 0.4442,
+      "actual_default_rate": 0.2807
+    },
+    "HIGH": {
+      "count": 2524,
+      "percentage": 25.2,
+      "avg_default_probability": 0.7053,
+      "actual_default_rate": 0.5131
+    }
+  },
+  "top_features": [
+    {
+      "feature": "int_rate",
+      "importance": 0.4625
+    },
+    {
+      "feature": "annual_inc",
+      "importance": 0.398
+    },
+    {
+      "feature": "dti",
+      "importance": 0.1965
+    },
+    {
+      "feature": "risk_composite",
+      "importance": 0.1377
+    },
+    {
+      "feature": "pub_rec",
+      "importance": 0.1376
+    }
+  ],
+  "hyperparameter_tuning": true
+}

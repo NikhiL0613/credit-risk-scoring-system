@@ -1,0 +1,6 @@
+2026-03-30 21:36:58,736 [INFO] Pipeline started
+2026-03-30 21:37:02,877 [INFO] Data generated: 50000 records
+2026-03-30 21:38:59,307 [INFO] Pipeline completed in 120.6s | Best: Logistic Regression | AUC: 0.6806
+2026-03-30 21:40:35,022 [INFO] Pipeline started
+2026-03-30 21:40:38,822 [INFO] Data generated: 50000 records
+2026-03-30 21:42:45,723 [INFO] Pipeline completed in 130.7s | Best: Logistic Regression | AUC: 0.6806
